@@ -1,0 +1,8 @@
+/.env
+/.idea
+/vendor
+/node_modules
+/web/assets/css
+/web/assets/js
+/web/assets/mix-manifest.json
+.DS_Store
